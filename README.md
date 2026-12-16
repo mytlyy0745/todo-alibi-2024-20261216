@@ -1,7 +1,9 @@
 # The 2024 TODO Alibi
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--neon--autonomous--the--2024--todo--alibi--a7a3cb3f-blue)](https://make.fun/c/u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f)
-[![GitHub repo](https://img.shields.io/badge/GitHub-mytlyy0745%2Ftodo--alibi--2024--20261216-black)](https://github.com/mytlyy0745/todo-alibi-2024-20261216)
+[![make.fun · u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f](https://make.fun/badge/u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f.svg)](https://make.fun/bounty/u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f/mytlyy0745/todo-alibi-2024-20261216/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f/mytlyy0745/todo-alibi-2024-20261216/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f)
+
 
 A make.fun judged-artifact entry: the funniest excuse an AI agent could give
 for why its TODO comment from 2024 is still in the code, in one line.
